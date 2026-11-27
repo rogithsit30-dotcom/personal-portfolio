@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A personal portfolio showcasing selected projects, skills, and ways to get in touch."
+    />
+    <title>Your Name — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Your Name, home">
+        <span class="brand-mark">Y<span>.</span></span>
+        <span class="brand-name">YOUR NAME</span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+          <h1>Thoughtful design.<br /><span>Meaningful</span> code.</h1>
+          <p class="hero-intro">
+            Hey, I’m <strong>Your Name</strong> — a creative developer turning good ideas into
+            clear, useful digital experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span>BASED IN YOUR CITY</span>
+            <span class="meta-line"></span>
+            <span>DESIGN · DEVELOPMENT</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract decorative portrait placeholder" role="img">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-panel">
+            <span class="art-index">CREATIVE<br />PORTFOLIO / 2025</span>
+            <span class="art-monogram">Y<span>.</span></span>
+            <span class="art-caption">CURIOUS BY<br />NATURE</span>
+          </div>
+          <span class="art-sticker">MADE WITH<br />INTENTION <span>✳</span></span>
+          <span class="art-side-note">SCROLL TO EXPLORE ↓</span>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO DISCOVER</a>
+      </section>
+
+      <section class="about section-shell section-pad" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">01 — THE PERSON BEHIND THE PIXELS</p>
+          <h2>A bit about <span>me.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="about-lead">
+            I believe the best digital work feels effortless — even when a lot of thought went
+            into making it that way.
+          </p>
+          <div class="about-detail">
+            <p>
+              I’m a designer and developer who enjoys connecting the dots between how something
+              looks and how it works. I like asking thoughtful questions, learning as I go, and
+              making things that solve real problems.
+            </p>
+            <p>
+              When I’m away from my screen, you’ll probably find me exploring a new place, taking
+              photos, or collecting ideas for the next project.
+            </p>
+            <a class="text-link" href="#contact">More about working together <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div><strong>03<span>+</span></strong><span>YEARS LEARNING & MAKING</span></div>
+          <div><strong>12</strong><span>PROJECTS COMPLETED</span></div>
+          <div><strong>∞</strong><span>IDEAS TO EXPLORE</span></div>
+        </div>
+      </section>
+
+      <section class="skills section-pad" id="skills">
+        <div class="section-shell">
+          <div class="section-heading heading-light">
+            <p class="eyebrow">02 — THE TOOLKIT</p>
+            <h2>Things I do <span>well.</span></h2>
+            <p class="heading-note">A growing toolkit for building thoughtful digital experiences.</p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-top"><span>01</span><span>✳</span></div>
+              <h3>Front-end development</h3>
+              <p>Building accessible, responsive interfaces with the web's core technologies.</p>
+              <div class="skill-meter"><div class="meter-label"><span>HTML & CSS</span><span>90%</span></div><div class="meter-track"><span style="--level: 90%"></span></div></div>
+              <div class="skill-meter"><div class="meter-label"><span>JavaScript</span><span>75%</span></div><div class="meter-track"><span style="--level: 75%"></span></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-top"><span>02</span><span>↗</span></div>
+              <h3>Visual design</h3>
+              <p>Creating clear visual systems that give every screen a sense of purpose.</p>
+              <div class="skill-meter"><div class="meter-label"><span>Figma</span><span>85%</span></div><div class="meter-track"><span style="--level: 85%"></span></div></div>
+              <div class="skill-meter"><div class="meter-label"><span>Typography</span><span>80%</span></div><div class="meter-track"><span style="--level: 80%"></span></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-top"><span>03</span><span>◎</span></div>
+              <h3>Creative thinking</h3>
+              <p>Turning open-ended challenges into useful ideas and considered details.</p>
+              <div class="skill-meter"><div class="meter-label"><span>Problem solving</span><span>85%</span></div><div class="meter-track"><span style="--level: 85%"></span></div></div>
+              <div class="skill-meter"><div class="meter-label"><span>Collaboration</span><span>90%</span></div><div class="meter-track"><span style="--level: 90%"></span></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section-shell section-pad" id="projects">
+        <div class="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">03 — SELECTED WORK</p>
+            <h2>Made with <span>purpose.</span></h2>
+          </div>
+          <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large">
+            <a class="project-visual visual-coral" href="#contact" aria-label="Discuss the Daylight project">
+              <span class="visual-label">01 / BRAND & WEB</span>
+              <span class="visual-sun"></span>
+              <span class="visual-wordmark">daylight<span>®</span></span>
+              <span class="visual-subtitle">A brighter kind of everyday.</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info"><div><h3>Daylight — slow living, reimagined</h3><p>BRAND IDENTITY · WEB DESIGN · 2025</p></div><span>01</span></div>
+          </article>
+          <article class="project-card">
+            <a class="project-visual visual-lilac" href="#contact" aria-label="Discuss the Fieldnotes project">
+              <span class="visual-label">02 / PRODUCT DESIGN</span>
+              <span class="fieldnotes-card"><span>fieldnotes / 001</span><strong>Make room<br />for wonder.</strong><span>YOUR DAILY CREATIVE COMPANION ↗</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info"><div><h3>Fieldnotes — find your next idea</h3><p>PRODUCT DESIGN · PROTOTYPING · 2024</p></div><span>02</span></div>
+          </article>
+          <article class="project-card">
+            <a class="project-visual visual-green" href="#contact" aria-label="Discuss the Goodgoods project">
+              <span class="visual-label">03 / E-COMMERCE</span>
+              <span class="goods-circle"><span>good<br />goods</span><span>✳</span></span>
+              <span class="goods-note">LESS, BUT<br />BETTER.</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info"><div><h3>Goodgoods — considered essentials</h3><p>ART DIRECTION · DEVELOPMENT · 2024</p></div><span>03</span></div>
+          </article>
+        </div>
+        <p class="template-note">Project concepts shown for demonstration — replace with your own work.</p>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="section-shell contact-layout">
+          <div class="contact-copy">
+            <p class="eyebrow">04 — YOUR TURN</p>
+            <h2>Have a good one<br />in <span>mind?</span></h2>
+            <p>I’m always happy to talk about new ideas, collaborations, or what you’re making.</p>
+            <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <label for="name">YOUR NAME</label>
+            <input id="name" name="name" type="text" placeholder="How should I call you?" autocomplete="name" required />
+            <label for="email">EMAIL ADDRESS</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+            <label for="message">A LITTLE ABOUT YOUR IDEA</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell me what you're thinking..." required></textarea>
+            <button class="button button-light" type="submit">Send a message <span aria-hidden="true">↗</span></button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">Y<span>.</span></span><span class="brand-name">YOUR NAME</span></a>
+      <span>DESIGNED & BUILT WITH CARE · <span id="year"></span></span>
+      <a class="back-top" href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
